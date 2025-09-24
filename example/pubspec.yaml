@@ -35,6 +35,9 @@ dependencies:
       url: https://github.com/Mayb3Nots/flutter_audio_query
       ref: master
 
+  assets_audio_player_plus:
+    path: ../
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -49,8 +52,8 @@ dependency_overrides:
   # assets_audio_player_web: ^3.0.0
 
   # uncomment to match local repos
-  assets_audio_player_plus:
-    path: ../
+  # assets_audio_player_plus:
+  #   path: ../
   # assets_audio_player_web:
   #  path: ../assets_audio_player_web
 
